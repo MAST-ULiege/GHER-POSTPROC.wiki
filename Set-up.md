@@ -14,7 +14,7 @@
 
 `ln -s ../GHER-POSTPROC/G3D_class.py .`
 
-`ln -s ../GHER-POSTPROC/G3D_class.py`
+`ln -s ../GHER-POSTPROC/N3D_class.py .`
 
 `cp -r /home/acad/ulg-mast/acapet/NEMO_ANALYSIS/config_files_004 ./config_files_004`
 
