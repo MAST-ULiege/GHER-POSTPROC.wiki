@@ -1,0 +1,34 @@
+!! Needs updates !!
+
+* Python requirements : 
+
+..
+
+
+
+`git clone https://github.com/MAST-ULiege/GHER-POSTPROC`
+
+`mkdir MyDir`
+
+`cd MyDir`
+
+`ln -s ../GHER-POSTPROC/G3D_class.py .`
+
+`ln -s ../GHER-POSTPROC/G3D_class.py`
+
+`cp -r /home/acad/ulg-mast/acapet/NEMO_ANALYSIS/config_files_004 ./config_files_004`
+
+`cp ../GHER-POSTPROC/Examples/{OSR4_JRC.py,submit_zenobe.sh,local_NEMO_JRC1.yml} .
+
+`qsub -v scr=OSR4_JRC.py submit_zenobe.sh`
+
+
+
+
+
+
+
+
+
+
+
