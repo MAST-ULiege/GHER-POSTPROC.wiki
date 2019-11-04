@@ -20,6 +20,10 @@
 
 `cp ../GHER-POSTPROC/Examples/{OSR4_JRC.py,submit_zenobe.sh,local_NEMO_JRC1.yml} .`
 
+`sed s:NEMO_ANALYSIS:MyDir: <submit_zenobe.sh >tmp.sh`
+
+`mv tmp.sh submit_zenobe.sh`
+
 `qsub -v scr=OSR4_JRC.py submit_zenobe.sh`
 
 
