@@ -7,9 +7,11 @@ In the future, you could update pyenv with:
 > pyenv update
 
 Now pyenv will manage your Python virtual environments. Install a Python version (e.g 3.5.0) with this command:
-> pyenv install 3.5.0
+> pyenv install 3.7.5
 
-You can check which python versions are installed using
+On Zenobe, the system python version is 2.6.6, which does not allow to use GHER-POSTPROC. I had trouble installing python 3.5.0 due to missing system libraries when compiling Python. However I could install 2.7.15 and this allows to use GHER-POSTPROC. On my own machines (Debian buster and CentOS 7), I could install any Python version without errors.
+
+You can check which python versions are currently available with:
 > pyenv versions
 
 The one with a * is the one currently in use. If you just want to know which one is currently used, type:
@@ -26,5 +28,5 @@ This saves a file called .python-version in that directory. You can verify every
 If you want to create virtual environments (rather than simply changing the python version), use the command
 > pyenv virtualenv some_name
 
-Now, you can add packages to the specific python version or python virtual environment without messing up the system version (which could in turn break pip, yum, etc).
+If you modify the system Python version and/or packages, this could break other utilities (like yum, which is kind of critical in CentOS). But now, switch to another python version and virtual environment using pyenv, and you can add packages without messing with the system version. 
 > pip install matplotlib numpy
