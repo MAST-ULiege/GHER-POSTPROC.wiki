@@ -20,6 +20,7 @@ In any directory, you can choose to use a specific python version every time you
 
 This saves a file called .python-version in that directory. You can verify everything is set as expected:
 > python --version
+
 > pip --version  (or pip3 --version)
 
 If you want to create virtual environments (rather than simply changing the python version), use the command
