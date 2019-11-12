@@ -1,9 +1,4 @@
-!! Needs updates !!
-
-* Python requirements : 
-
-..
-
+First, install a virtual environment, see 
 
 
 `git clone https://github.com/MAST-ULiege/GHER-POSTPROC`
