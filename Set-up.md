@@ -1,5 +1,7 @@
-First, install a virtual environment, see 
+First, you may want to install a Python virtual environment, see [Python setup](https://github.com/MAST-ULiege/GHER-POSTPROC/wiki/Python-setup).
 
+Next, install the required python packages for GHER-POSTPROC:
+`pip install matplotlib numpy`
 
 `git clone https://github.com/MAST-ULiege/GHER-POSTPROC`
 
