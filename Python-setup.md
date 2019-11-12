@@ -3,7 +3,7 @@ Pyenv (and the pyenv-virtualenv plugin) can be installed from github, there's ev
 > curl https://pyenv.run | bash
 
 Restart your shell to take the new environment variables into account (e.g. log out and log in again).
-You can update pyenv with:
+In the future, you could update pyenv with:
 > pyenv update
 
 Now pyenv will manage your Python virtual environments. Install a Python version (e.g 3.5.0) with this command:
