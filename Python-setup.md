@@ -18,8 +18,7 @@ The one with a * is the one currently in use. If you just want to know which one
 In any directory, you can choose to use a specific python version every time you're in that directory by typing (once):
 > pyenv local 3.5.0
 
-This saves a file called .python-version in that directory
-You can verify everything is set as expected:
+This saves a file called .python-version in that directory. You can verify everything is set as expected:
 > python --version
 > pip --version  (or pip3 --version)
 
